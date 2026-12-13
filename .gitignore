@@ -1,0 +1,4 @@
+tp2
+*.o
+.DS_Store
+__MACOSX/
